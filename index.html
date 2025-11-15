@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个 Phaser 游戏</title>
+    <script src="https://unpkg.com/phaser@3.70.0/dist/phaser.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /*display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;*/
+            background: #222;
+        }
+
+        #game-container {
+    width: 100vw;    /* 视口宽度的100% */
+    height: 100vh;   /* 视口高度的100% */
+}
+    </style>
+</head>
+<body>
+    <!-- 这个 <div> 将是 Phaser 游戏画布的容器 -->
+    <div id="game-container"></div>
+    <!-- 引入我们即将编写的游戏逻辑文件 -->
+    <script src="src/game.js"></script>
+</body>
+</html>
